@@ -35,3 +35,9 @@ Pylint checks the source and test files for common errors and code quality issue
 python -m pip install -r requirements-dev.txt
 python -m pylint src/greeter/greet.py tests/test_greet.py
 ```
+
+## Pull requests and CI
+
+Create a branch, commit your changes, and open a pull request targeting `main`. Review the diff and feedback, then update the branch as needed. Run the tests and lint checks described above before requesting review.
+
+GitHub Actions runs the checks when changes are pushed to `main`. It does not currently run automatically on pull requests, so review the local check results before merging. Check the Actions run after the change reaches `main`.
