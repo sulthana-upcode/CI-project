@@ -16,6 +16,10 @@ class GreetTests(unittest.TestCase):
         """The function returns the default greeting."""
         self.assertEqual(greet("Ada"), "Hello, !")
 
+    def test_greet_returns_same_default_for_another_name(self):
+        """The function returns the default greeting for any name."""
+        self.assertEqual(greet("Grace"), "Hello, !")
+
 
 if __name__ == "__main__":
     unittest.main()
