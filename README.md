@@ -1,3 +1,5 @@
+[![Tests](https://github.com/sulthana-upcode/CI-project/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/sulthana-upcode/CI-project/actions/workflows/tests.yml)
+
 # greeter
 
 A small Python command-line app that prints a friendly greeting.
