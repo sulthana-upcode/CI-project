@@ -45,3 +45,17 @@ Create a branch, commit your changes, and open a pull request targeting `main`. 
 GitHub Actions runs the checks when changes are pushed to `main`. To run them manually, open the repository's **Actions** tab, select the **Tests** workflow, click **Run workflow**, choose a branch, and confirm with **Run workflow**. Check the resulting Actions run for its status.
 
 The workflow does not run automatically on pull requests, so review the local check results before merging.
+
+### Failure email notifications
+
+The workflow sends an email when a step fails, including linting or testing. It uses `dawidd6/action-send-mail` and SMTP credentials. Add these as **repository Actions secrets** under **Settings → Secrets and variables → Actions**:
+
+| Secret | Value |
+| --- | --- |
+| `SMTP_SERVER` | Your email provider's SMTP server address |
+| `SMTP_PORT` | The SMTP port for your provider |
+| `SMTP_USERNAME` | SMTP account username (also used as the sender address) |
+| `SMTP_PASSWORD` | SMTP password or provider-issued app password |
+| `EMAIL_TO` | Email address that should receive failure alerts |
+
+The email includes the repository, branch, commit, and a link to the failed Actions run. GitHub's account email setting alone does not provide SMTP credentials; get the SMTP details and any required app password from your email provider.
