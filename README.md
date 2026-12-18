@@ -42,7 +42,7 @@ python -m pylint src/greeter/greet.py tests/test_greet.py
 
 Create a branch, commit your changes, and open a pull request targeting `main`. Review the diff and feedback, then update the branch as needed. Run the tests and lint checks described above before requesting review.
 
-GitHub Actions runs the checks when changes are pushed to `main`. To run them manually, open the repository's **Actions** tab, select the **Tests** workflow, click **Run workflow**, choose a branch, and confirm with **Run workflow**. Check the resulting Actions run for its status.
+GitHub Actions runs the checks when changes are pushed to `main` or `testgreet`. To run them manually, open the repository's **Actions** tab, select the **Tests** workflow, click **Run workflow**, choose a branch, and confirm with **Run workflow**. Check the resulting Actions run for its status.
 
 The workflow does not run automatically on pull requests, so review the local check results before merging.
 
