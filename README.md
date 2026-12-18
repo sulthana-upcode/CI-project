@@ -46,6 +46,10 @@ GitHub Actions runs the checks when changes are pushed to `main` or `testgreet`.
 
 The workflow does not run automatically on pull requests, so review the local check results before merging.
 
+### Downloading test output
+
+The workflow saves verbose unittest output in `test-output.txt` and uploads it as the `test-output` artifact, including when the test step fails. To access it, open the workflow run in the repository's **Actions** tab, then download **test-output** from the **Artifacts** section on the run summary page. Unzip the downloaded file and open `test-output.txt` to review the test results while debugging.
+
 ### Failure email notifications
 
 The workflow sends an email when a step fails, including linting or testing. It uses `dawidd6/action-send-mail` and SMTP credentials. Add these as **repository Actions secrets** under **Settings → Secrets and variables → Actions**:
